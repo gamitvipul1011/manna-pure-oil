@@ -200,7 +200,7 @@ const Footer = () => {
               <ul className="space-y-3 text-white">
                 <li className="flex gap-3">
                   <FaPhone className="mt-1 text-[#FACC15]" />
-                  <span>+91 78742 39595</span>
+                  <span>+91 82004 47104</span>
                 </li>
 
                 <li className="flex gap-3">
