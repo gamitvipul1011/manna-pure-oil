@@ -1,10 +1,10 @@
 // ============================================================
 // MANNA PURE OIL — Static Product & Category Data
 // Backend વગર — hardcoded data
-// WhatsApp: +91 78742 39595
+// WhatsApp: +91 782004 47104
 // ============================================================
 
-export const WHATSAPP_NUMBER = '917874239595';
+export const WHATSAPP_NUMBER = '918200447104';
 
 // ──────────────────────────────────────────────
 // CATEGORIES
