@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next';
 
 const WhatsAppButton = () => {
   const { t } = useTranslation();
-  const phoneNumber = '917874239595'; // Replace with actual number
+  const phoneNumber = '918200447104'; // Replace with actual number
   const message = encodeURIComponent(
     'Hello! I want to know more about Manna Pure Oil products.'
   );
