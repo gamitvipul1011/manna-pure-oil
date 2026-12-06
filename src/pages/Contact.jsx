@@ -52,7 +52,7 @@ const Contact = () => {
   };
 
   const contactInfo = [
-    { icon: <FaPhone />, en: 'Phone ', gu: 'મોબાઈલ નંબર',  valueEn: "+91 7874239595",
+    { icon: <FaPhone />, en: 'Phone ', gu: 'મોબાઈલ નંબર',  valueEn: "+91 8200447104",
     valueGu: "91 7874239595", color: 'bg-green-50 text-green-600' },
     { icon: <FaEnvelope />, en: 'Email', gu: 'ઈમેલ', valueEn: "maanapureoil@gmail.com",valueGu: "maanapureoil@gmail.com", color: 'bg-blue-50 text-blue-600' },
     { icon: <FaMapMarkerAlt />, en: 'Address', gu: 'સરનામું', valueEn: "Dolara, Vyara-Ahwa Rd, Tapi, Gujarat 394655",
