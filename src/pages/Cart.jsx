@@ -33,7 +33,7 @@ const Cart = () => {
   const isGuj = i18n.language === 'gu';
 
   // ✅ Your Business WhatsApp Number
-  const WHATSAPP_NUMBER = '917874239595';
+  const WHATSAPP_NUMBER = '918200447104';
 
   // Checkout form state
   const [showCheckoutModal, setShowCheckoutModal] = useState(false);
