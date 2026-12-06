@@ -148,7 +148,7 @@ const TermsConditions = () => {
       content: (
         <>
           <p>Email: mannapureoil@gmail.com</p>
-          <p>Phone: +91 78742 39595</p>
+          <p>Phone: +91 82004 47104</p>
         </>
       ),
     },
