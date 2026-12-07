@@ -168,12 +168,12 @@ const PrivacyPolicy = () => {
       title: isGu ? "સંપર્ક કરો" : "Contact Us",
       content: isGu ? (
         <>
-          <p>ફોન: +91 78742 39595</p>
+          <p>ફોન: +91 82004 47104</p>
           <p>ઈમેલ: mannapureoil@gmail.com</p>
         </>
       ) : (
         <>
-          <p>Phone: +91 78742 39595</p>
+          <p>Phone: +91 82004 47104</p>
           <p>Email: mannapureoil@gmail.com</p>
         </>
       ),
