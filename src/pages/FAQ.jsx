@@ -95,7 +95,7 @@ const FAQ = () => {
         <div className="mt-10 text-center bg-brand-purple-700 rounded-2xl p-6 text-white">
           <p className="font-bold text-lg mb-2">{isGu ? 'હજુ પ્રશ્ન છે? 💬' : 'Still have questions? 💬'}</p>
           <a
-            href="https://wa.me/917874239595?text=Hello!%20I%20have%20a%20question%20about%20Manna%20Pure%20Oil"
+            href="https://wa.me/918200447104?text=Hello!%20I%20have%20a%20question%20about%20Manna%20Pure%20Oil"
             target="_blank"
             rel="noreferrer"
             className="inline-block mt-2 bg-green-500 hover:bg-green-600 transition px-6 py-3 rounded-full font-semibold text-white"
