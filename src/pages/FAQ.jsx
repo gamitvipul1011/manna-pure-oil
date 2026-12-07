@@ -53,8 +53,8 @@ const FAQ = () => {
     {
       q: isGu ? 'Bulk order available?' : 'Do you offer bulk orders?',
       a: isGu
-        ? 'હા, bulk orders ઉપર special discount available. WhatsApp ઉપર contact karo: +91 78742 39595.'
-        : 'Yes, special discounts are available on bulk orders. Contact us on WhatsApp: +91 78742 39595.',
+        ? 'હા, bulk orders ઉપર special discount available. WhatsApp ઉપર contact karo: +91 82004 47104.'
+        : 'Yes, special discounts are available on bulk orders. Contact us on WhatsApp: +91 82004 47104.',
     },
   ];
 
