@@ -198,10 +198,27 @@ const Footer = () => {
               </h3>
 
               <ul className="space-y-3 text-white">
-                <li className="flex gap-3">
-                  <FaPhone className="mt-1 text-[#FACC15]" />
-                  <span>+91 82004 47104</span>
-                </li>
+  {/* Calling Number */}
+  <li className="flex items-center gap-3">
+    <FaPhone className="text-[#FACC15]" />
+    <a href="tel:+917874239595" className="hover:text-[#FACC15] transition">
+      +91 78742 39595
+    </a>
+  </li>
+
+  {/* WhatsApp Number */}
+  <li className="flex items-center gap-3">
+    <FaWhatsapp className="text-lg text-[#FACC15]" />
+    <a
+      href="https://wa.me/918200447104"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="hover:text-[#FACC15] transition"
+    >
+      +91 82004 47104
+    </a>
+  </li>
+</ul>
 
                 <li className="flex gap-3">
                   <FaEnvelope className="mt-1 text-[#FACC15]" />
