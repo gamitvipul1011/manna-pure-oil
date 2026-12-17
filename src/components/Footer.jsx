@@ -100,7 +100,7 @@ const Footer = () => {
     },
     {
       icon: <FaInstagram />,
-      link: "https://www.instagram.com/maannapureoil?igsh=MXFlems3Ynd2a2pldg==",
+      link: "https://www.instagram.com/mannapureoil?knvt=MXFlems3Ynd2a2pldg==",
     },
     {
       icon: <FaYoutube />,
