@@ -7,11 +7,11 @@ import {
   FaInstagram,
   FaYoutube,
   FaPhone,
+  FaWhatsapp, // <-- 1. Aa add karyu
   FaEnvelope,
   FaMapMarkerAlt,
   FaArrowRight,
 } from "react-icons/fa";
-
 import logoImg from "../assets/logo5.jpeg";
 import warli from "../assets/warli011.jpeg";
 
@@ -21,14 +21,11 @@ const FooterSubscribe = ({ isGu }) => {
 
   const handleSub = (e) => {
     e.preventDefault();
-
     if (!email || !email.includes("@")) {
       toast.error(isGu ? "માન્ય ઈમેલ દાખલ કરો" : "Enter a valid email");
       return;
     }
-
     setLoading(true);
-
     setTimeout(() => {
       toast.success(
         isGu
@@ -47,7 +44,6 @@ const FooterSubscribe = ({ isGu }) => {
           ? "નવી માહિતી માટે સબ્સ્ક્રાઇબ કરો"
           : "Subscribe for latest updates"}
       </p>
-
       <form
         onSubmit={handleSub}
         className="flex overflow-hidden rounded-full border border-yellow-300/40 bg-white/10 shadow-lg backdrop-blur-sm"
@@ -59,7 +55,6 @@ const FooterSubscribe = ({ isGu }) => {
           placeholder={isGu ? "તમારો ઈમેલ" : "Enter your email"}
           className="w-full bg-white/95 px-4 py-2.5 text-sm text-black focus:outline-none"
         />
-
         <button
           type="submit"
           disabled={loading}
@@ -71,10 +66,10 @@ const FooterSubscribe = ({ isGu }) => {
     </div>
   );
 };
+
 const Footer = () => {
   const { i18n } = useTranslation();
   const isGu = i18n.language === "gu";
-
   const cardClass =
     "rounded-2xl border border-[#FACC15]/15 bg-[#17382E]/45 p-4 shadow-lg backdrop-blur-sm sm:p-5";
 
@@ -105,8 +100,7 @@ const Footer = () => {
     },
     {
       icon: <FaInstagram />,
-      link:
-        "https://www.instagram.com/maannapureoil?igsh=MXFlems3Ynd2a2pldg==",
+      link: "https://www.instagram.com/maannapureoil?igsh=MXFlems3Ynd2a2pldg==",
     },
     {
       icon: <FaYoutube />,
@@ -128,12 +122,10 @@ const Footer = () => {
                   alt="Manna Pure Oil"
                   className="h-12 w-12 rounded-full border-2 border-[#FACC15] object-cover sm:h-14 sm:w-14"
                 />
-
                 <div>
                   <h2 className="whitespace-nowrap text-[18px] font-extrabold text-[#FACC15] sm:text-[20px] lg:text-[22px]">
                     {isGu ? "માના પ્યોર ઓઈલ" : "Manna Pure Oil"}
                   </h2>
-
                   <p className="mt-1 text-[10px] uppercase text-[#FEF3C7] sm:text-[11px]">
                     {isGu
                       ? "શુદ્ધ કોલ્ડ પ્રેસ્ડ ઓઈલ"
@@ -141,13 +133,11 @@ const Footer = () => {
                   </p>
                 </div>
               </div>
-
               <p className="text-sm text-[#FFFBEB]">
                 {isGu
                   ? "કોલ્ડ પ્રેસ્ડ થી કઢેલું શુદ્ધ કોલ્ડ-પ્રેસ્ડ તેલ — ૧૦૦% કુદરતી, કોઈ રસાયણ નહીં."
                   : "Cold Pressed Oil extracted pure oil — 100% natural, no chemicals, no heat."}
               </p>
-
               <FooterSubscribe isGu={isGu} />
             </div>
 
@@ -156,7 +146,6 @@ const Footer = () => {
               <h3 className="mb-4 text-base font-bold text-[#FACC15]">
                 {isGu ? "ઝડપી લિંક્સ" : "Quick Links"}
               </h3>
-
               <ul className="space-y-3">
                 {links.map((link, i) => (
                   <li key={i}>
@@ -176,7 +165,6 @@ const Footer = () => {
               <h3 className="mb-4 text-base font-bold text-[#FACC15]">
                 {isGu ? "નીતિઓ" : "Policies"}
               </h3>
-
               <ul className="space-y-3">
                 {policies.map((p, i) => (
                   <li key={i}>
@@ -196,37 +184,39 @@ const Footer = () => {
               <h3 className="mb-4 text-base font-bold text-[#FACC15]">
                 {isGu ? "સંપર્ક કરો" : "Contact Us"}
               </h3>
-
               <ul className="space-y-3 text-white">
-  {/* Calling Number */}
-  <li className="flex items-center gap-3">
-    <FaPhone className="text-[#FACC15]" />
-    <a href="tel:+917874239595" className="hover:text-[#FACC15] transition">
-      +91 78742 39595
-    </a>
-  </li>
+                {/* Calling Number */}
+                <li className="flex items-center gap-3">
+                  <FaPhone className="shrink-0 text-[#FACC15]" />
+                  <a
+                    href="tel:+917874239595"
+                    className="hover:text-[#FACC15] transition"
+                  >
+                    +91 78742 39595
+                  </a>
+                </li>
 
-  {/* WhatsApp Number */}
-  <li className="flex items-center gap-3">
-    <FaWhatsapp className="text-lg text-[#FACC15]" />
-    <a
-      href="https://wa.me/918200447104"
-      target="_blank"
-      rel="noopener noreferrer"
-      className="hover:text-[#FACC15] transition"
-    >
-      +91 82004 47104
-    </a>
-  </li>
-</ul>
+                {/* WhatsApp Number */}
+                <li className="flex items-center gap-3">
+                  <FaWhatsapp className="shrink-0 text-lg text-[#FACC15]" />
+                  <a
+                    href="https://wa.me/918200447104"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-[#FACC15] transition"
+                  >
+                    +91 82004 47104
+                  </a>
+                </li>
+                {/* <-- 2. Ahiya thi extra </ul> kadhi nakhyu */}
 
                 <li className="flex gap-3">
-                  <FaEnvelope className="mt-1 text-[#FACC15]" />
-                  <span>mannapureoil@gmail.com</span>
+                  <FaEnvelope className="mt-1 shrink-0 text-[#FACC15]" />
+                  <span className="break-all">mannapureoil@gmail.com</span>
                 </li>
 
                 <li className="flex gap-3">
-                  <FaMapMarkerAlt className="mt-1 text-[#FACC15]" />
+                  <FaMapMarkerAlt className="mt-1 shrink-0 text-[#FACC15]" />
                   <span>
                     {isGu
                       ? "ડોલારા, વ્યારા-આહવા રોડ, તા-વ્યારા, જિ-તાપી"
@@ -272,4 +262,5 @@ const Footer = () => {
     </footer>
   );
 };
+
 export default Footer;
